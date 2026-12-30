@@ -1,6 +1,4 @@
 最终形态：
-
-```
               GPT-5.6
                   |
               CEO / CTO
@@ -26,7 +24,6 @@
               Code Review
                  |
               Codex
-```
 
 
 这个架构比单纯让 Claude Code 写代码更接近真实软件公司的组织模式。
